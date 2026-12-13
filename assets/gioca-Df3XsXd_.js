@@ -1,0 +1,1 @@
+import{t as e}from"./Game-B-pc305I.js";var t=e;export{t as component};

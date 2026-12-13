@@ -1,0 +1,1 @@
+import{t as e}from"./Game-BGtWkjy3.js";var t=e;export{t as component};
